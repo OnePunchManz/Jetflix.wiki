@@ -1,4 +1,4 @@
-# **Database Scheme**
+# **Database Schema**
 ## Users Table
 | `Users Table`     | data type | details                   |
 |-------------------|-----------|---------------------------|
