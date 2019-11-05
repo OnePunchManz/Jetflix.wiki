@@ -1,4 +1,4 @@
-Welcome to the Jetflix wiki!
+**Welcome to the Jetflix wiki!**
 
 <a href="https://github.com/OnePunchManz/Jetflix/wiki/MVP-List">MVP List</a>
 
