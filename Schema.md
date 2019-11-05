@@ -31,8 +31,8 @@
 
 ## My List Table
 
-| `My List Table` | data type | details     |
-|-----------------|-----------|-------------|
-| list_item_no    | integer   | primary key |
-| movie_id        | integer   | foreign key |
-| tv_show_id      | integer   | foreign key |
+| `My List Table` | data type | details               |
+|-----------------|-----------|-----------------------|
+| list_item_no    | integer   | primary key           |
+| movie_id        | integer   | foreign key, optional |
+| tv_show_id      | integer   | foreign key, optional |
