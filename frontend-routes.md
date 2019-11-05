@@ -2,7 +2,7 @@
 
 # Our components are organized as follows:
 
-** Root**
+** Root **
 * App
  * * NavBar
   * * (main component goes here)
@@ -10,9 +10,9 @@
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-login
+login <br>
 SessionForm  
-signup 
+signup <br>
 SessionForm 
 browse
 BrowseComponent 
