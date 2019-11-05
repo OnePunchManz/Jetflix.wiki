@@ -10,10 +10,10 @@
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-** /login**
+** /login **
  * SessionForm
-** /signup**
+** /signup **
  * SessionForm
-**/browse**
+** /browse **
  *BrowseComponent
 
