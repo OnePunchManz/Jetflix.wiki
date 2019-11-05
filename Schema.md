@@ -29,10 +29,10 @@
 | Actor            | string    | optional          |
 | Year             | date      | optional          |
 
-## Watched Table
+## My List Table
 
-| `Watched Table` | data type | details     |
+| `My List Table` | data type | details     |
 |-----------------|-----------|-------------|
-| User_id         | integer   | foreign key |
+| list_item_no    | integer   | primary key |
 | movie_id        | integer   | foreign key |
 | tv_show_id      | integer   | foreign key |
