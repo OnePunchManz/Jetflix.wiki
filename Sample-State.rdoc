@@ -10,7 +10,7 @@
         Actor: '',
         Year: ''
         }
- tv_shows {
+   tv_shows {
       1: {
         tv_show_id: 2,
        title: 'One Punch Man',
@@ -30,9 +30,9 @@
         credit_card_number: 9384939393951209
               
       }
-    mediaWatched: {
-      1: {
-        user_id: 1,
+    watched_list: {
+       {
+        list_item_no: 1,
         movie_id: 1,
       }
     }
