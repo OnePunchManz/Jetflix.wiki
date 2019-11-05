@@ -10,7 +10,7 @@
         Actor: '',
         Year: ''
         }
-   tv_shows {
+    tv_shows {
       1: {
         tv_show_id: 2,
        title: 'One Punch Man',
